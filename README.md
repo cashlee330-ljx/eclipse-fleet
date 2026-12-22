@@ -1,5 +1,7 @@
 # 日蚀线 · Eclipse Fleet
 
+[完整成片](https://github.com/cashlee330-ljx/eclipse-fleet/blob/9ac4cc787782c96283b2720d9bcf979b4539697c/media/eclipse-46s.mp4) · [发布包](https://github.com/cashlee330-ljx/eclipse-fleet/blob/9ac4cc787782c96283b2720d9bcf979b4539697c/media/eclipse-publishing.zip) · [制作工程](https://github.com/cashlee330-ljx/eclipse-fleet/blob/9ac4cc787782c96283b2720d9bcf979b4539697c/media/eclipse-production.zip) · [全部素材](https://github.com/cashlee330-ljx/eclipse-fleet/tree/media/media) · [版本说明](https://github.com/cashlee330-ljx/eclipse-fleet/releases/tag/v1.0.0)
+
 如果人类的科技发展没有被锁死，两翼包抄能否突破对手的正面火力？
 
 这部 46 秒的科幻短片用同一套三维模型讲述战局。前 25 秒展示航线推演、舰体装配和舰队编排，后 21 秒将镜头带入交火现场。画面由 C++ 程序在 CPU 上逐帧渲染，字幕排版、配乐和音效由 Python 完成。
